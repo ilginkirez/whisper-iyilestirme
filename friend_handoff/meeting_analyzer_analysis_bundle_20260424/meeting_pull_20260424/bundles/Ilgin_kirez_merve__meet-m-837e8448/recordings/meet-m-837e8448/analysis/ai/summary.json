@@ -1,0 +1,83 @@
+{
+  "session_id": "meet-m-837e8448",
+  "generated_at": "2026-04-22T13:30:39.228325+00:00",
+  "executiveSummary": "Toplantıda sistemde kalma süresinin düşmesi ve ücretli kullanıcıya geçiş oranının düşük olması tartışıldı. Kullanıcıların sistemde kalma süresini artırmak ve ücretli kullanıcıya geçiş oranını yükseltmek için çeşitli öneriler sunuldu. Sistemde iyileştirmeler yapılması ve dolaylı ifadelerin yakalanması için çalışmalar yapılması kararlaştırıldı.",
+  "keyDecisions": [
+    "Sistemin daha hızlı çalışması için iyileştirme yapılması",
+    "İşlem süresini düşürmek",
+    "Dolaylı ifadeleri yakalayacak şekilde sistemi geliştirmek",
+    "Ücretli kullanıcıya geçiş oranını artırmak için uyarı veya yönlendirme eklemek"
+  ],
+  "actionItems": [
+    {
+      "id": "action-item-1-kullan-c-lar-n-sistemde-kalma-s-resini-a",
+      "title": "Kullanıcıların sistemde kalma süresini artırmak için sistemin daha hızlı çalışması",
+      "description": null,
+      "assignee_id": null,
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    },
+    {
+      "id": "action-item-2-sistemin-i-lem-s-resini-d-rmek",
+      "title": "Sistemin işlem süresini düşürmek",
+      "description": null,
+      "assignee_id": null,
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    },
+    {
+      "id": "action-item-3-dolayl-ifadeleri-yakalayacak-ekilde-sist",
+      "title": "Dolaylı ifadeleri yakalayacak şekilde sistemi geliştirmek",
+      "description": null,
+      "assignee_id": null,
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    },
+    {
+      "id": "action-item-4-konu-mac-ayr-m-n-daha-g-venli-hale-getir",
+      "title": "Konuşmacı ayrımını daha güvenli hale getirmek",
+      "description": null,
+      "assignee_id": null,
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    },
+    {
+      "id": "action-item-5-emin-olunmayan-durumlarda-kullan-c-ya-so",
+      "title": "Emin olunmayan durumlarda kullanıcıya soru sormak",
+      "description": null,
+      "assignee_id": null,
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    },
+    {
+      "id": "action-item-6-karma-zelli-ini-y-nlendirecek-bir-uyar-v",
+      "title": "Çıkarma özelliğini yönlendirecek bir uyarı veya yönlendirimi eklemek",
+      "description": null,
+      "assignee_id": null,
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    },
+    {
+      "id": "action-item-7-plan-karmak-ve-ba-layacak-i-leri-planlam",
+      "title": "Planı çıkarmak ve başlayacak işleri planlamak",
+      "description": null,
+      "assignee_id": "person-ilg-n-kirez",
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    }
+  ],
+  "topics": [
+    "Sistem Performansı",
+    "Kullanıcı Deneyimi",
+    "Ücretli Kullanıcı Geçiş Oranı",
+    "Sistem İyileştirmeleri",
+    "Dolaylı İfadelerin Yakalanması"
+  ]
+}

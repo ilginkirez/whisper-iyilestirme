@@ -1,0 +1,41 @@
+{
+  "id": "m-3cb35cc2",
+  "title": "Deneme iki",
+  "description": "Dnjdhejs",
+  "scheduled_start": "2026-04-22T13:31:00.000Z",
+  "scheduled_end": "2026-04-22T13:40:00.000Z",
+  "status": "completed",
+  "organizer_name": "Ilgın Kirez",
+  "organizer_email": "ilginkirezzz@gmail.com",
+  "organizer_role": "member",
+  "organizer_department": "Teknik Lider",
+  "organizer_avatar": null,
+  "session_id": "meet-m-3cb35cc2",
+  "created_at": "2026-04-22T13:30:55.083779+00:00",
+  "updated_at": "2026-04-22T13:32:05.356044+00:00",
+  "participants": [
+    {
+      "user_id": "usr-493e504f",
+      "name": "Ilgın Kirez",
+      "email": "ilginkirezz@gmail.com",
+      "role": "member",
+      "department": "Yazılım",
+      "avatar": null,
+      "participant_type": "internal_user",
+      "response_status": "pending",
+      "position": 0
+    },
+    {
+      "user_id": "usr-5f6eef52",
+      "name": "Merve Çatalkaya",
+      "email": "mervecatalkaya9124@gmail.com",
+      "role": "member",
+      "department": "Genel",
+      "avatar": null,
+      "participant_type": "internal_user",
+      "response_status": "pending",
+      "position": 1
+    }
+  ],
+  "agenda": []
+}

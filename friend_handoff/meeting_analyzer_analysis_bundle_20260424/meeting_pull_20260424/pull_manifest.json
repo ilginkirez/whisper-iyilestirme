@@ -1,0 +1,48 @@
+[
+  {
+    "meeting_title": "Deneme iki",
+    "meeting_id": "m-3cb35cc2",
+    "session_id": "meet-m-3cb35cc2",
+    "bundle_dir": "c:\\Users\\HP\\Desktop\\akilli-toplanti-analizi\\downloads\\meeting_pull_20260424\\bundles\\Deneme_iki__meet-m-3cb35cc2",
+    "recordings_exists": true,
+    "session_storage_exists": true,
+    "recordings_files": [
+      "recordings\\meet-m-3cb35cc2\\analysis\\speakers.rttm",
+      "recordings\\meet-m-3cb35cc2\\analysis\\speech_segments.json",
+      "recordings\\meet-m-3cb35cc2\\individual\\EG_aAvYtrFiJuNK.json",
+      "recordings\\meet-m-3cb35cc2\\individual\\EG_erwxLNtcaSZJ.json",
+      "recordings\\meet-m-3cb35cc2\\individual\\par_a0d323-TR_AMBRMV8RhomqgY.ogg",
+      "recordings\\meet-m-3cb35cc2\\individual\\par_a62900-TR_AMJpJc46ZMGQbw.ogg",
+      "recordings\\meet-m-3cb35cc2\\analysis\\ai\\summary.json",
+      "recordings\\meet-m-3cb35cc2\\analysis\\ai\\transcript.json"
+    ],
+    "session_storage_files": [
+      "session_storage\\meet-m-3cb35cc2\\events.jsonl",
+      "session_storage\\meet-m-3cb35cc2\\session.json"
+    ]
+  },
+  {
+    "meeting_title": "Ilgın kirez merve",
+    "meeting_id": "m-837e8448",
+    "session_id": "meet-m-837e8448",
+    "bundle_dir": "c:\\Users\\HP\\Desktop\\akilli-toplanti-analizi\\downloads\\meeting_pull_20260424\\bundles\\Ilgin_kirez_merve__meet-m-837e8448",
+    "recordings_exists": true,
+    "session_storage_exists": true,
+    "recordings_files": [
+      "recordings\\meet-m-837e8448\\analysis\\speakers.rttm",
+      "recordings\\meet-m-837e8448\\analysis\\speech_segments.json",
+      "recordings\\meet-m-837e8448\\individual\\EG_NjHoHYDHG5aH.json",
+      "recordings\\meet-m-837e8448\\individual\\EG_RLKC7TGvTQpo.json",
+      "recordings\\meet-m-837e8448\\individual\\EG_zFitK9vUue3F.json",
+      "recordings\\meet-m-837e8448\\individual\\par_343bb9-TR_AMLpf38pbPAKPm.ogg",
+      "recordings\\meet-m-837e8448\\individual\\par_4ebc65-TR_AMtSxGtqTHygpg.ogg",
+      "recordings\\meet-m-837e8448\\individual\\par_98f231-TR_AM53fnaVrdYyC5.ogg",
+      "recordings\\meet-m-837e8448\\analysis\\ai\\summary.json",
+      "recordings\\meet-m-837e8448\\analysis\\ai\\transcript.json"
+    ],
+    "session_storage_files": [
+      "session_storage\\meet-m-837e8448\\events.jsonl",
+      "session_storage\\meet-m-837e8448\\session.json"
+    ]
+  }
+]

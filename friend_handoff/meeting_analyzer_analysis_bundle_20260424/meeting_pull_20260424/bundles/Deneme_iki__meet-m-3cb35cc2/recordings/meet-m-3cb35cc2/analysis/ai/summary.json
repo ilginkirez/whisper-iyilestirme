@@ -1,0 +1,24 @@
+{
+  "session_id": "meet-m-3cb35cc2",
+  "generated_at": "2026-04-22T13:32:51.478469+00:00",
+  "executiveSummary": "Kullanıcı sayısında artış olsa da, kullanıcıların sisteminde kalma süresi düşmüştür. Bu durum, kullanıcıların ilk deneyiminde beklenen sonuçları alamadıklarını gösteriyor. Sorunun çözümü için çalışılacaktır.",
+  "keyDecisions": [
+    "Sorunun çözümü için çalışılacaktır."
+  ],
+  "actionItems": [
+    {
+      "id": "action-item-1-kullan-c-lar-n-sisteminde-kalma-s-resini",
+      "title": "Kullanıcıların sisteminde kalma süresini artırmak için çözüm bulmak",
+      "description": null,
+      "assignee_id": "person-ilg-n-kirez",
+      "due_date": null,
+      "priority": "medium",
+      "needs_review": false
+    }
+  ],
+  "topics": [
+    "Kullanıcı Sayısı",
+    "Kullanıcı Deneyimi",
+    "Sistem Kalma Süresi"
+  ]
+}

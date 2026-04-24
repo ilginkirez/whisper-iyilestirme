@@ -1,0 +1,63 @@
+{
+  "session_id": "meet-m-3cb35cc2",
+  "generated_at": "2026-04-22T13:32:51.478469+00:00",
+  "full_text": "[Merve Çatalkaya | 00:00:00 - 00:00:09]\nMerhaba Özgün, son haftanın verilerine baktım, kullanıcı sayısının artışı var ama kullanıcıların sisteminde kalma süresi düşmüş.\n\n[Ilgın Kirez | 00:00:04 - 00:00:16]\nMerhaba Merve. Evet, ben de fark ettim.\n\n[Merve Çatalkaya | 00:00:09 - 00:00:24]\nBu biraz sıkıntı demek ki kullanınca ilk deneyini tam istediğimi anlamıyor olabilir.\n\n[Ilgın Kirez | 00:00:16 - 00:00:19]\nKudancı yakışıncı hep nerede, keyif olduğundan izleyeceğim.\n\n[Ilgın Kirez | 00:00:19 - 00:00:32]\nBen bu konuda çözüleceğim. Görüşürüz.\n\n[Merve Çatalkaya | 00:00:24 - 00:00:31]\nTamamdır, görüşmek üzere.",
+  "segments": [
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_a62900",
+      "start": 0.41,
+      "end": 9.8,
+      "text": "Merhaba Özgün, son haftanın verilerine baktım, kullanıcı sayısının artışı var ama kullanıcıların sisteminde kalma süresi düşmüş."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_a0d323",
+      "start": 4.89,
+      "end": 16.27,
+      "text": "Merhaba Merve. Evet, ben de fark ettim."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_a62900",
+      "start": 9.8,
+      "end": 24.4,
+      "text": "Bu biraz sıkıntı demek ki kullanınca ilk deneyini tam istediğimi anlamıyor olabilir."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_a0d323",
+      "start": 16.27,
+      "end": 19.27,
+      "text": "Kudancı yakışıncı hep nerede, keyif olduğundan izleyeceğim."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_a0d323",
+      "start": 19.27,
+      "end": 32.8,
+      "text": "Ben bu konuda çözüleceğim. Görüşürüz."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_a62900",
+      "start": 24.4,
+      "end": 31.09,
+      "text": "Tamamdır, görüşmek üzere."
+    }
+  ],
+  "sources": [
+    {
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "file_path": "meet-m-3cb35cc2/individual/par_a0d323-TR_AMBRMV8RhomqgY.ogg",
+      "start_offset_sec": 0.0
+    },
+    {
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "file_path": "meet-m-3cb35cc2/individual/par_a62900-TR_AMJpJc46ZMGQbw.ogg",
+      "start_offset_sec": 0.0
+    }
+  ]
+}

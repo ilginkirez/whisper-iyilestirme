@@ -1,0 +1,230 @@
+{
+  "session_id": "meet-m-837e8448",
+  "generated_at": "2026-04-22T13:30:39.228325+00:00",
+  "full_text": "[Ahmet Yilmaz | 00:00:00 - 00:00:08]\nKameramı da kutalsın. İki iki iki. Tamam için konuşuyorlar.\n\n[Merve Çatalkaya | 00:00:00 - 00:00:07]\nNe yapıyorsunuz?\n\n[Merve Çatalkaya | 00:00:07 - 00:00:11]\nBen de iyiyim.\n\n[Ahmet Yilmaz | 00:00:08 - 00:00:21]\nTamam. Ağa konuşunca Merve'ni sıkıyorum.\n\n[Merve Çatalkaya | 00:00:11 - 00:00:14]\nBiraz arka planda çok gürültü var.\n\n[Merve Çatalkaya | 00:00:14 - 00:00:19]\nAaa ben de.\n\n[Merve Çatalkaya | 00:00:19 - 00:00:42]\nDuyabiliyor musun?\n\n[Merve Çatalkaya | 00:00:42 - 00:00:46]\nSon verilerine baktım.\n\n[Merve Çatalkaya | 00:00:46 - 00:00:48]\nKullanınç sayısında artış var.\n\n[Merve Çatalkaya | 00:00:48 - 00:00:50]\nAma kullanıcıların sistemde kalma süresi düşmüş.\n\n[Merve Çatalkaya | 00:00:50 - 00:00:59]\nBu biraz sıkıntı.\n\n[Merve Çatalkaya | 00:00:59 - 00:01:03]\nDemek ki kullanıcı ilk deneyimde tam istediğini bulamıyor olabilir.\n\n[Merve Çatalkaya | 00:01:03 - 00:01:23]\nKullanıncının sisteme girdikten sonra hangi adımlarda çıktığını detaylı inceleyelim.\n\n[Merve Çatalkaya | 00:01:23 - 00:01:33]\nKullanıncı bunu hissediyordur kesin.\n\n[Merve Çatalkaya | 00:01:33 - 00:01:34]\nBunu hissediyordur kesin.\n\n[Merve Çatalkaya | 00:01:34 - 00:01:39]\nSistemin daha hızlı çalışması için bir iyileştirme yapmamız lazım.\n\n[Merve Çatalkaya | 00:01:39 - 00:01:41]\nÖzellikle işlem süresini düşürelim.\n\n[Merve Çatalkaya | 00:01:41 - 00:01:48]\nToplantıdan göre çıkarma kısmı nasıl gidiyor?\n\n[Merve Çatalkaya | 00:01:48 - 00:02:02]\nEvet insanlar genelde dolaylı konuşuyor zaten.\n\n[Merve Çatalkaya | 00:02:02 - 00:02:10]\nBu dolaylı ifadeleri de yakalayacak şekilde sistemi geliştirelim.\n\n[Merve Çatalkaya | 00:02:10 - 00:02:21]\nO zaman konuşmacı ayrımı daha güvenli hale getirelim.\n\n[Merve Çatalkaya | 00:02:21 - 00:02:23]\nEmin olunmayan durumlarda kullanıcıya soralım.\n\n[Merve Çatalkaya | 00:02:23 - 00:02:34]\nÜcretli kullanıcıya geçiş oranında düşük.\n\n[Merve Çatalkaya | 00:02:34 - 00:02:37]\nDeneyen var ama satın alan az.\n\n[Merve Çatalkaya | 00:02:37 - 00:02:58]\nÇıkarma özelliğini yönlendirecek bir uyarı veya yönlendirimi ekleyelim.\n\n[Ilgın Kirez | 00:03:08 - 00:03:11]\nbu aktif hale getirelim. En azından temin hainliği çalışsın.\n\n[Ilgın Kirez | 00:03:12 - 00:03:17]\nBen bugün bunları başlayıp planı çıkarıyorum.\n\n[Ilgın Kirez | 00:03:17 - 00:03:18]\nGörüşürüz.\n\n[Ilgın Kirez | 00:03:18 - 00:03:21]\nMerhaba.",
+  "segments": [
+    {
+      "speaker": "Ahmet Yilmaz",
+      "participant_id": "par_4ebc65",
+      "start": 0.12,
+      "end": 8.74,
+      "text": "Kameramı da kutalsın. İki iki iki. Tamam için konuşuyorlar."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 0.19,
+      "end": 7.13,
+      "text": "Ne yapıyorsunuz?"
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 7.13,
+      "end": 11.09,
+      "text": "Ben de iyiyim."
+    },
+    {
+      "speaker": "Ahmet Yilmaz",
+      "participant_id": "par_4ebc65",
+      "start": 8.74,
+      "end": 21.32,
+      "text": "Tamam. Ağa konuşunca Merve'ni sıkıyorum."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 11.09,
+      "end": 14.11,
+      "text": "Biraz arka planda çok gürültü var."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 14.11,
+      "end": 19.97,
+      "text": "Aaa ben de."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 19.97,
+      "end": 42.98,
+      "text": "Duyabiliyor musun?"
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 42.98,
+      "end": 46.81,
+      "text": "Son verilerine baktım."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 46.81,
+      "end": 48.81,
+      "text": "Kullanınç sayısında artış var."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 48.81,
+      "end": 50.81,
+      "text": "Ama kullanıcıların sistemde kalma süresi düşmüş."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 50.81,
+      "end": 59.56,
+      "text": "Bu biraz sıkıntı."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 59.56,
+      "end": 63.56,
+      "text": "Demek ki kullanıcı ilk deneyimde tam istediğini bulamıyor olabilir."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 63.56,
+      "end": 83.0,
+      "text": "Kullanıncının sisteme girdikten sonra hangi adımlarda çıktığını detaylı inceleyelim."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 83.0,
+      "end": 93.18,
+      "text": "Kullanıncı bunu hissediyordur kesin."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 93.18,
+      "end": 94.68,
+      "text": "Bunu hissediyordur kesin."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 94.68,
+      "end": 99.28,
+      "text": "Sistemin daha hızlı çalışması için bir iyileştirme yapmamız lazım."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 99.28,
+      "end": 101.28,
+      "text": "Özellikle işlem süresini düşürelim."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 101.28,
+      "end": 108.96,
+      "text": "Toplantıdan göre çıkarma kısmı nasıl gidiyor?"
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 108.96,
+      "end": 122.7,
+      "text": "Evet insanlar genelde dolaylı konuşuyor zaten."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 122.7,
+      "end": 130.81,
+      "text": "Bu dolaylı ifadeleri de yakalayacak şekilde sistemi geliştirelim."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 130.81,
+      "end": 141.13,
+      "text": "O zaman konuşmacı ayrımı daha güvenli hale getirelim."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 141.13,
+      "end": 143.63,
+      "text": "Emin olunmayan durumlarda kullanıcıya soralım."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 143.63,
+      "end": 154.85,
+      "text": "Ücretli kullanıcıya geçiş oranında düşük."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 154.85,
+      "end": 157.35,
+      "text": "Deneyen var ama satın alan az."
+    },
+    {
+      "speaker": "Merve Çatalkaya",
+      "participant_id": "par_343bb9",
+      "start": 157.35,
+      "end": 178.16,
+      "text": "Çıkarma özelliğini yönlendirecek bir uyarı veya yönlendirimi ekleyelim."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_98f231",
+      "start": 188.68,
+      "end": 191.56,
+      "text": "bu aktif hale getirelim. En azından temin hainliği çalışsın."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_98f231",
+      "start": 192.32,
+      "end": 197.58,
+      "text": "Ben bugün bunları başlayıp planı çıkarıyorum."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_98f231",
+      "start": 197.58,
+      "end": 198.92,
+      "text": "Görüşürüz."
+    },
+    {
+      "speaker": "Ilgın Kirez",
+      "participant_id": "par_98f231",
+      "start": 198.92,
+      "end": 201.8,
+      "text": "Merhaba."
+    }
+  ],
+  "sources": [
+    {
+      "participant_id": "par_4ebc65",
+      "display_name": "Ahmet Yilmaz",
+      "file_path": "meet-m-837e8448/individual/par_4ebc65-TR_AMtSxGtqTHygpg.ogg",
+      "start_offset_sec": 0.0
+    },
+    {
+      "participant_id": "par_98f231",
+      "display_name": "Ilgın Kirez",
+      "file_path": "meet-m-837e8448/individual/par_98f231-TR_AM53fnaVrdYyC5.ogg",
+      "start_offset_sec": 0.0
+    },
+    {
+      "participant_id": "par_343bb9",
+      "display_name": "Merve Çatalkaya",
+      "file_path": "meet-m-837e8448/individual/par_343bb9-TR_AMLpf38pbPAKPm.ogg",
+      "start_offset_sec": 0.0
+    }
+  ]
+}

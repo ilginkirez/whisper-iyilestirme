@@ -1,0 +1,430 @@
+{
+  "session_id": "meet-m-3cb35cc2",
+  "status": "ready",
+  "generated_at": "2026-04-22T13:32:06.697872+00:00",
+  "timebase": "recording",
+  "recording_started_at": "2026-04-22T13:31:00.664334+00:00",
+  "segments_path": "meet-m-3cb35cc2/analysis/speech_segments.json",
+  "rttm_path": "meet-m-3cb35cc2/analysis/speakers.rttm",
+  "segments": [
+    {
+      "segment_id": 1,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 3.61,
+      "end_sec": 5.09,
+      "duration_sec": 1.48,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:04.274334+00:00",
+      "end_at": "2026-04-22T13:31:05.754334+00:00"
+    },
+    {
+      "segment_id": 2,
+      "type": "overlap",
+      "overlap": true,
+      "start_sec": 5.09,
+      "end_sec": 5.73,
+      "duration_sec": 0.64,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        },
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "start_at": "2026-04-22T13:31:05.754334+00:00",
+      "end_at": "2026-04-22T13:31:06.394334+00:00"
+    },
+    {
+      "segment_id": 3,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 5.73,
+      "end_sec": 8.34,
+      "duration_sec": 2.61,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:06.394334+00:00",
+      "end_at": "2026-04-22T13:31:09.004334+00:00"
+    },
+    {
+      "segment_id": 4,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 8.58,
+      "end_sec": 8.81,
+      "duration_sec": 0.23,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:09.244334+00:00",
+      "end_at": "2026-04-22T13:31:09.474334+00:00"
+    },
+    {
+      "segment_id": 5,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 8.92,
+      "end_sec": 13.79,
+      "duration_sec": 4.87,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:09.584334+00:00",
+      "end_at": "2026-04-22T13:31:14.454334+00:00"
+    },
+    {
+      "segment_id": 6,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 13.81,
+      "end_sec": 14.83,
+      "duration_sec": 1.02,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:14.474334+00:00",
+      "end_at": "2026-04-22T13:31:15.494334+00:00"
+    },
+    {
+      "segment_id": 7,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 14.83,
+      "end_sec": 16.15,
+      "duration_sec": 1.32,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        }
+      ],
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "start_at": "2026-04-22T13:31:15.494334+00:00",
+      "end_at": "2026-04-22T13:31:16.814334+00:00"
+    },
+    {
+      "segment_id": 8,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 16.57,
+      "end_sec": 17.53,
+      "duration_sec": 0.96,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        }
+      ],
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "start_at": "2026-04-22T13:31:17.234334+00:00",
+      "end_at": "2026-04-22T13:31:18.194334+00:00"
+    },
+    {
+      "segment_id": 9,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 17.58,
+      "end_sec": 18.13,
+      "duration_sec": 0.55,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        }
+      ],
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "start_at": "2026-04-22T13:31:18.244334+00:00",
+      "end_at": "2026-04-22T13:31:18.794334+00:00"
+    },
+    {
+      "segment_id": 10,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 18.17,
+      "end_sec": 20.13,
+      "duration_sec": 1.96,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        }
+      ],
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "start_at": "2026-04-22T13:31:18.834334+00:00",
+      "end_at": "2026-04-22T13:31:20.794334+00:00"
+    },
+    {
+      "segment_id": 11,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 20.24,
+      "end_sec": 20.67,
+      "duration_sec": 0.43,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:20.904334+00:00",
+      "end_at": "2026-04-22T13:31:21.334334+00:00"
+    },
+    {
+      "segment_id": 12,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 20.71,
+      "end_sec": 21.18,
+      "duration_sec": 0.47,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:21.374334+00:00",
+      "end_at": "2026-04-22T13:31:21.844334+00:00"
+    },
+    {
+      "segment_id": 13,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 21.2,
+      "end_sec": 25.51,
+      "duration_sec": 4.31,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:21.864334+00:00",
+      "end_at": "2026-04-22T13:31:26.174334+00:00"
+    },
+    {
+      "segment_id": 14,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 25.67,
+      "end_sec": 27.34,
+      "duration_sec": 1.67,
+      "participants": [
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "start_at": "2026-04-22T13:31:26.334334+00:00",
+      "end_at": "2026-04-22T13:31:28.004334+00:00"
+    },
+    {
+      "segment_id": 15,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 28.3,
+      "end_sec": 29.94,
+      "duration_sec": 1.64,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        }
+      ],
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "start_at": "2026-04-22T13:31:28.964334+00:00",
+      "end_at": "2026-04-22T13:31:30.604334+00:00"
+    },
+    {
+      "segment_id": 16,
+      "type": "overlap",
+      "overlap": true,
+      "start_sec": 29.94,
+      "end_sec": 30.93,
+      "duration_sec": 0.99,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        },
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "start_at": "2026-04-22T13:31:30.604334+00:00",
+      "end_at": "2026-04-22T13:31:31.594334+00:00"
+    },
+    {
+      "segment_id": 17,
+      "type": "overlap",
+      "overlap": true,
+      "start_sec": 30.93,
+      "end_sec": 31.16,
+      "duration_sec": 0.23,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        },
+        {
+          "participant_id": "par_a62900",
+          "display_name": "Merve Çatalkaya"
+        }
+      ],
+      "start_at": "2026-04-22T13:31:31.594334+00:00",
+      "end_at": "2026-04-22T13:31:31.824334+00:00"
+    },
+    {
+      "segment_id": 18,
+      "type": "single",
+      "overlap": false,
+      "start_sec": 31.16,
+      "end_sec": 33.72,
+      "duration_sec": 2.56,
+      "participants": [
+        {
+          "participant_id": "par_a0d323",
+          "display_name": "Ilgın Kirez"
+        }
+      ],
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "start_at": "2026-04-22T13:31:31.824334+00:00",
+      "end_at": "2026-04-22T13:31:34.384334+00:00"
+    }
+  ],
+  "summary": [
+    {
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "segment_count": 9,
+      "single_segment_count": 6,
+      "overlap_segment_count": 3,
+      "total_speaking_sec": 10.85,
+      "overlap_involved_sec": 1.86,
+      "first_spoken_sec": 5.09,
+      "last_spoken_sec": 33.72,
+      "speaking_percentage_of_recording": 29.6,
+      "speaking_percentage_of_active_speech": 38.83,
+      "overlap_percentage_of_speaking": 17.14
+    },
+    {
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "segment_count": 12,
+      "single_segment_count": 9,
+      "overlap_segment_count": 3,
+      "total_speaking_sec": 18.95,
+      "overlap_involved_sec": 1.86,
+      "first_spoken_sec": 3.61,
+      "last_spoken_sec": 31.16,
+      "speaking_percentage_of_recording": 51.69,
+      "speaking_percentage_of_active_speech": 67.82,
+      "overlap_percentage_of_speaking": 9.82
+    }
+  ],
+  "metrics": {
+    "recording_duration_sec": 36.661,
+    "processing_duration_sec": 1.3132,
+    "real_time_factor": 0.0358,
+    "processing_speed_x": 27.9173,
+    "active_speech_sec": 27.94,
+    "active_speech_percentage": 76.21,
+    "single_speech_sec": 26.08,
+    "single_speech_percentage": 71.14,
+    "overlap_duration_sec": 1.86,
+    "overlap_percentage_of_recording": 5.07,
+    "overlap_percentage_of_active_speech": 6.66,
+    "silence_duration_sec": 8.721,
+    "silence_percentage": 23.79,
+    "segment_count": 18,
+    "single_segment_count": 15,
+    "overlap_segment_count": 3,
+    "segment_density_per_min": 29.4591,
+    "average_segment_duration_sec": 1.5522,
+    "median_segment_duration_sec": 1.17
+  },
+  "analysis_parameters": {
+    "vad_backend": "energy",
+    "sample_rate_hz": 16000,
+    "frame_length_ms": 25,
+    "hop_length_ms": 10,
+    "adaptive_window_sec": 30.0,
+    "threshold_multiplier": 2.5,
+    "noise_floor": 0.02,
+    "global_speech_floor": 0.03,
+    "use_spectral": true,
+    "spectral_flatness_threshold": 0.6,
+    "bleed_ratio": 0.15,
+    "dominant_ratio": 5.0,
+    "min_segment_ms": 200
+  },
+  "source_tracks": [
+    {
+      "participant_id": "par_a0d323",
+      "display_name": "Ilgın Kirez",
+      "stream_id": "TR_AMBRMV8RhomqgY",
+      "connection_id": "PA_mkjdFmZacTxC",
+      "file_path": "meet-m-3cb35cc2/individual/par_a0d323-TR_AMBRMV8RhomqgY.ogg",
+      "start_time_offset_ms": 0,
+      "end_time_offset_ms": null,
+      "has_audio": true
+    },
+    {
+      "participant_id": "par_a62900",
+      "display_name": "Merve Çatalkaya",
+      "stream_id": "TR_AMJpJc46ZMGQbw",
+      "connection_id": "PA_UqVQ9YyLzgDd",
+      "file_path": "meet-m-3cb35cc2/individual/par_a62900-TR_AMJpJc46ZMGQbw.ogg",
+      "start_time_offset_ms": 0,
+      "end_time_offset_ms": null,
+      "has_audio": true
+    }
+  ],
+  "error": null
+}
